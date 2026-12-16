@@ -1,76 +1,37 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Matthew DeGraffenreid
-=============================================================================================================================================
+# MATT>_ DeGraffenreid
 
-Full-Stack Engineer
--------------------
+**Staff Systems & AI Engineer** — designing deterministic harnesses for coding agents, autonomous SDLC pipelines, and real-time voice AI infrastructure.
 
-I am a Software Engineer, bringing extensive experience and expertise in full-stack development. With a proven track record of successfully guiding teams and delivering high-quality projects, I am dedicated to driving innovation and efficiency. I thrive in fast-paced environments and am committed to continuously enhancing my skills to stay at the forefront of the industry.
+- **Focus:** Agentic software delivery, deterministic LLM validation gates, multi-agent orchestration, and low-latency Conversational AI (Twilio Flex, Genesys AudioHook, Dialogflow).
+- **Principle:** Treat AI agents like untrusted distributed systems—bound them with strict schemas, deterministic gates, and verifiable behavioral evidence.
 
-* 🌍  I'm based in Denver
-* ✉️  You can contact me at [matthew@degraffenreid.io](mailto:matthew@degraffenreid.io)
+---
 
-<p align="center">My GitHub Stats</p>
-<p align="center">
-  <a href="http://www.github.com/matt-degraffenreid"><img src="https://github-readme-stats.vercel.app/api?username=matt-degraffenreid&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="matt-degraffenreid's GitHub stats" /></a>
-  <a href="http://www.github.com/matt-degraffenreid"><img src="https://github-readme-streak-stats.herokuapp.com/?user=matt-degraffenreid&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-</p>
+## Featured AI Engineering Work
 
+| Project | What It Does | Stack |
+|---|---|---|
+| [**`agent-skills`**](https://github.com/matt-degraffenreid/agent-skills) | 23 portable AI coding agent skills across 4 plugin bundles (SDD, adversarial TDD/review, 10-stage autonomous SDLC, spin watchdogs) backed by zero-dependency Python CLI validation gates. | `Python` `Claude Code` `Gemini CLI` `Codex` `Cursor` |
+| [**`twilio-flex-agent-assist-integration`**](https://github.com/matt-degraffenreid/twilio-flex-agent-assist-integration) | Real-time voice & chat Contact Center AI integration embedding Google Cloud Dialogflow Agent Assist (live transcription, coaching, smart reply, summarization) into Twilio Flex UI v2. | `TypeScript` `React` `Twilio Flex` `Dialogflow` `GCP` |
 
-<h3 align="center">Skills</h3>
+---
 
-<p align="center">
+## Selected Open-Source Contributions
 
-  <h4>Frontend</h4> 
-    <p align="left">
-      <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a>
-    </p>
+- [**`GoogleCloudPlatform/agent-assist-integrations`**](https://github.com/GoogleCloudPlatform/agent-assist-integrations) — Shipped Twilio Flex v3 integration ([`#64`](https://github.com/GoogleCloudPlatform/agent-assist-integrations/pull/64)), voice/SIPREC streaming support ([`#16`](https://github.com/GoogleCloudPlatform/agent-assist-integrations/pull/16)), Salesforce LWC UI modules ([`#22`](https://github.com/GoogleCloudPlatform/agent-assist-integrations/pull/22)), and Genesys Cloud synchronization & crash resilience ([`#117`](https://github.com/GoogleCloudPlatform/agent-assist-integrations/pull/117)).
+- [**`di-sukharev/opencommit`**](https://github.com/di-sukharev/opencommit) — Added Husky git-hook integration ([`#79`](https://github.com/di-sukharev/opencommit/pull/79)) and contributor issue templates ([`#78`](https://github.com/di-sukharev/opencommit/pull/78)) for GPT-powered commit generation.
 
-  <h4>Scripting</h4>
-  <p align="left">
-<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash.svg" width="36" height="36" alt="GNU Bash" /></a>
-</p>
-</p>
+---
 
-#### Code Editors
+## Core Stack
 
-<p align="left">
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a>
-</p>
+- **AI & Agent Systems:** Multi-agent orchestration, spec-driven development (SDD), deterministic Python validation gates, Claude Code / Gemini CLI / Codex / Cursor plugin ecosystems, Dialogflow & real-time Voice AI
+- **Backend & Distributed Systems:** Python, TypeScript, Go, Node.js, Fastify, WebSockets, SQLite / PostgreSQL, Hexagonal Architecture
+- **Cloud & Infrastructure:** Google Cloud Platform (Cloud Run, Dialogflow, Terraform / Magic Modules), Docker, GitHub Actions CI/CD, Linux (Arch / Hyprland)
 
-#### Frontend
+---
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" width="36" height="36" alt="Webpack" /></a><a href="https://babeljs.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/babel-colored.svg" width="36" height="36" alt="Babel" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a>
-</p>
+## Contact
 
-#### Backend and Database
-
-<p align="left">
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-</p>
-
-#### Cloud
-
-<p align="left">
-<a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a>
-</p>
-
-### Other Technologies 
-
-<p align="left">
-<a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored.svg" width="36" height="36" alt="MacOS" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
-</p>
-
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/matt-degraffenreid" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a></p>
-
-### Badges
-
-
-
-
-
-
-<a href="http://www.github.com/matt-degraffenreid"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=matt-degraffenreid&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
+- **Email:** [matthew@degraffenreid.io](mailto:matthew@degraffenreid.io)
+- **GitHub:** [github.com/matt-degraffenreid](https://github.com/matt-degraffenreid)
